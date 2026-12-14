@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Belo Estilo · Moda masculina em Setubinha</title>
+<meta name="description" content="Fale no WhatsApp, entre no Grupo VIP ou venha à loja: Av. Nossa Senhora da Conceição, 55, Centro de Setubinha.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Belo Estilo · Moda masculina em Setubinha">
+<meta property="og:description" content="WhatsApp, Grupo VIP e endereço da loja. Enviamos para todo o Brasil.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -12 80 64'%3E%3Crect x='-8' y='-12' width='80' height='64' rx='14' fill='%230b0b0b'/%3E%3Cpath fill='%23d4ad55' d='M6 33L2 10l16 12L32 4l14 18 16-12-4 23z'/%3E%3Crect x='6' y='35' width='52' height='4' fill='%23d4ad55'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap">
+<style>
+:root{
+  --ink:#0b0b0b; --paper:#ffffff; --soft:#f4f4f4; --line:#e6e6e6; --muted:#666666;
+  --gold:#c9a24a; --gold-hi:#f1d98f; --gold-dk:#a8832f; --green:#1e9e50;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink);-webkit-text-size-adjust:100%}
+body{font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+ul{list-style:none}
+.page{max-width:480px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--paper)}
+.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+
+.brand{position:relative;display:inline-flex;flex-direction:column;align-items:center;gap:6px}
+.crown{width:52px;height:31px}
+.wordmark{font-size:40px;line-height:1;font-weight:800;letter-spacing:.18em;padding-left:.18em;background:linear-gradient(180deg,#f7e6ad 0%,#d4ad55 55%,#9c772b 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.status{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);font-size:12.5px;font-weight:600}
+.status[hidden]{display:none}
+.status .dot{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.status.open .dot{background:#34d36e;animation:pulse 1.8s infinite}
+
+/* Botões */
+.sheet{position:relative;flex:1;margin-top:-24px;padding:20px 16px 6px;border-radius:22px 22px 0 0;background:var(--paper);display:flex;flex-direction:column;gap:12px}
+.btn{display:flex;align-items:center;gap:14px;padding:16px 14px 16px 16px;border-radius:16px;transition:transform .12s ease}
+.btn:active{transform:scale(.985)}
+.ic{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:12px}
+.txt{flex:1;min-width:0;display:flex;flex-direction:column}
+.t{font-size:16px;line-height:1.2;font-weight:800}
+.s{margin-top:3px;font-size:12.5px;line-height:1.35;font-weight:500}
+.chev{width:20px;height:20px;opacity:.7}
+
+.wa{position:relative;overflow:hidden;padding:20px 14px 20px 16px;background:var(--green);color:#fff;box-shadow:0 14px 28px -14px rgba(30,158,80,.8)}
+.wa::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.30) 50%,transparent 65%);transform:translateX(-130%);animation:shine 4s ease-in-out 1s infinite;pointer-events:none}
+.wa .ic{background:rgba(255,255,255,.18)}
+.wa .t{font-size:18px}
+.wa .s{color:rgba(255,255,255,.9)}
+
+.vip{flex-direction:column;align-items:stretch;gap:0;background:var(--ink);color:#fff;border:1px solid rgba(201,162,74,.6)}
+.vip-head{display:flex;align-items:center;gap:14px}
+.vip .ic{background:linear-gradient(160deg,#f4df9c,#c9a24a 60%,#9a7629);color:var(--ink)}
+.vip .s{color:var(--gold-hi)}
+.vip-list{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)}
+.vip-list li{display:flex;align-items:flex-start;gap:6px;font-size:12.5px;line-height:1.3;font-weight:600;color:rgba(255,255,255,.92)}
+.vip-list .i{width:15px;height:15px;margin-top:1px;stroke:var(--gold);stroke-width:3}
+
+.map{background:#fff;border:2.5px solid var(--ink);box-shadow:0 12px 24px -12px rgba(0,0,0,.55),0 0 0 3px rgba(201,162,74,.35);padding:17px 12px 17px 14px}
+.map .ic{background:var(--ink);color:var(--gold-hi)}
+.map .t{font-size:17px}
+.map .s{color:var(--ink);font-weight:700}
+.map-go{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink)}
+.map-go .i{width:16px;height:16px;stroke:var(--gold-hi)}
+
+.perks{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:6px;padding:16px 0 8px;border-top:1px solid var(--line)}
+.perks li{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:11.5px;line-height:1.3;font-weight:600}
+.perks .i{stroke:var(--gold-dk)}
+
+
+
+/* Agenda: live shop e 12 do 12 */
+.agenda{display:flex;flex-direction:column;gap:10px}
+.ev{display:block;position:relative;overflow:hidden;padding:13px 14px;border-radius:16px}
+.ev-tag{display:flex;align-items:center;gap:7px;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.ev-t{display:block;margin-top:5px;font-size:17px;line-height:1.2;font-weight:800}
+.ev-s{display:block;margin-top:3px;font-size:12.5px;line-height:1.35;font-weight:600}
+.ev-clock{display:block;margin-top:9px;padding:9px 12px;border-radius:11px;background:rgba(241,217,143,.14);border:1px solid rgba(241,217,143,.4);font-size:20px;line-height:1.1;font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums;color:var(--gold-hi);text-align:center}
+.ev-clock:empty{display:none}
+.ev.live{background:linear-gradient(150deg,#0b0b0b,#241a08);color:#fff;border:1px solid rgba(241,217,143,.55)}
+.ev.live .ev-tag{color:var(--gold-hi)}
+.ev.live .ev-s{color:rgba(255,255,255,.88)}
+.rec{width:9px;height:9px;border-radius:50%;background:#ff3b30;box-shadow:0 0 0 0 rgba(255,59,48,.7);animation:recPulse 1.4s ease-out infinite}
+@keyframes recPulse{0%{box-shadow:0 0 0 0 rgba(255,59,48,.7)}70%{box-shadow:0 0 0 9px rgba(255,59,48,0)}100%{box-shadow:0 0 0 0 rgba(255,59,48,0)}}
+.agenda{margin:0;padding:6px 0 46px;background:#000}
+.ev.doze{background:#000;color:#fff;border-radius:0;border:0;text-align:center;padding:6px 16px 0}
+.ev-promo{display:block;font-size:clamp(30px,10vw,40px);line-height:1.2;font-weight:800;letter-spacing:.06em;background:linear-gradient(180deg,#f7e6ad 0%,#d4ad55 60%,#9c772b 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ev.doze .ev-tag{justify-content:center;margin-top:8px;color:#fff;font-size:12px}
+.ev.doze .ev-t{margin-top:8px;font-size:18px;color:#fff}
+.ev.doze .ev-s{color:var(--gold-hi);font-size:13px}
+.ev.hoje .ev-tag{color:#b3261e}
+.ev.live.hoje .ev-tag{color:var(--gold-hi)}
+.ev.hoje.doze .ev-tag{color:#ff5a4f}
+@media (prefers-reduced-motion:reduce){.rec{animation:none}}
+
+/* Botão do site em destaque */
+.site{position:relative;overflow:hidden;padding:20px 14px 20px 16px;border:0;background:linear-gradient(100deg,#a8822f 0%,#d8b660 30%,#f4df9c 50%,#d8b660 70%,#a8822f 100%);color:var(--ink);box-shadow:0 14px 28px -14px rgba(168,130,47,.95)}
+.site::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-130%);animation:shine 4s ease-in-out 2.2s infinite;pointer-events:none}
+.site .ic{background:var(--ink);color:var(--gold-hi)}
+.site .t{font-size:18px}
+.site .s{color:rgba(11,11,11,.82);font-weight:600}
+.site .chev{opacity:1}
+
+/* Contagem da Live Shop no topo */
+.livebar{padding:calc(11px + env(safe-area-inset-top)) 12px 12px;background:#000;text-align:center}
+.lb-tag{display:flex;align-items:center;justify-content:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.lb-lbl{margin-top:8px;font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:#ff4a4a}
+.lb-clock{margin-top:2px;font-size:clamp(26px,9vw,38px);line-height:1.1;font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums;color:#ff2b2b;text-shadow:0 0 16px rgba(255,43,43,.65),0 0 34px rgba(255,43,43,.35)}
+.lb-lbl[hidden]{display:none}
+
+/* Rodapé */
+.foot{padding:18px 20px calc(22px + env(safe-area-inset-bottom));background:var(--soft);text-align:center;font-size:12px;line-height:1.6;color:var(--muted)}
+.hours{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink)}
+.hours .i,.social .i{width:15px;height:15px}
+.social{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px;margin:8px 0 10px}
+.social a{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink)}
+.legal{font-size:11px}
+
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,110,.55)}70%{box-shadow:0 0 0 8px rgba(52,211,110,0)}100%{box-shadow:0 0 0 0 rgba(52,211,110,0)}}
+@keyframes pulse-red{0%{box-shadow:0 0 0 0 rgba(196,22,28,.5)}70%{box-shadow:0 0 0 7px rgba(196,22,28,0)}100%{box-shadow:0 0 0 0 rgba(196,22,28,0)}}
+@keyframes shine{0%{transform:translateX(-130%)}40%,100%{transform:translateX(130%)}}
+@media (prefers-reduced-motion:reduce){.wa::after,.status.open .dot{animation:none}}
+.status{margin-top:0;color:#fff;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08)}
+.livebar{padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:6px}
+.agenda{padding-top:2px;padding-bottom:44px}
+.mid{padding:34px 16px 36px;display:flex;flex-direction:column;align-items:center;gap:11px}
+.mid-row{display:flex;align-items:center;gap:14px;width:100%}
+.mid-row i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.mid-row i:last-child{background:linear-gradient(270deg,transparent,var(--gold))}
+.mid .crown{width:34px;height:20px}
+.mid .wordmark{font-size:26px}.mid{background:#000}
+.mid .crown{width:40px;height:24px}
+.mid .brand{gap:8px}
+.mid .wordmark{font-size:25px;white-space:nowrap}
+@media (max-width:350px){.mid .wordmark{font-size:21px}.mid-row{gap:10px}}
+.mid-row i{min-width:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8.5l4.5 4 4.5-7 4.5 7 4.5-4-1.8 9.5H4.8z"/><path d="M5 21h14"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></symbol>
+</svg>
+
+<div class="page">
+  <div class="livebar" id="evLive" role="timer" hidden>
+    <div class="lb-tag"><i class="rec"></i><span id="evLiveTag"></span></div>
+    <div class="lb-lbl" id="evLbl">Faltam</div>
+    <div class="lb-clock" id="evClock"></div>
+  </div>
+
+  <div class="mid">
+    <div class="mid-row"><i></i><div class="brand" role="img" aria-label="Belo Estilo"><svg class="crown" viewBox="-2 0 68 40" aria-hidden="true">
+        <defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e6ad"/><stop offset=".55" stop-color="#d4ad55"/><stop offset="1" stop-color="#9c772b"/></linearGradient></defs>
+        <g fill="url(#gold)"><path d="M6 33L2 10l16 12L32 4l14 18 16-12-4 23z"/><rect x="6" y="35" width="52" height="4" rx="1.5"/><circle cx="2" cy="9" r="2.6"/><circle cx="32" cy="3.4" r="2.6"/><circle cx="62" cy="9" r="2.6"/></g>
+      </svg><span class="wordmark">BELO ESTILO</span></div><i></i></div>
+    <p class="status" id="status" hidden><span class="dot"></span><span id="statusText"></span></p>
+  </div>
+
+  <section class="agenda" id="agenda" hidden>
+    <div class="ev doze">
+      <span class="ev-promo">PROMOÇÃO</span>
+      <span class="ev-tag"><span id="prTag"></span></span>
+      <span class="ev-t" id="prOferta"></span>
+      <span class="ev-s" id="prRegra"></span>
+    </div>
+  </section>
+
+  <main class="sheet">
+    <a class="btn wa" id="waLoja" data-conta="whats">
+      <span class="ic"><svg class="i"><use href="#i-chat"/></svg></span>
+      <span class="txt"><span class="t">Quero falar no WhatsApp</span><span class="s">Tire dúvidas, veja as peças e compre de onde estiver</span></span>
+      <svg class="i chev"><use href="#i-chev"/></svg>
+    </a>
+
+    <a class="btn site" id="waBarba" data-conta="barbeiro">
+      <span class="ic"><svg class="i"><use href="#i-scissors"/></svg></span>
+      <span class="txt"><span class="t">Falar com o barbeiro</span><span class="s">Marque seu horário pelo WhatsApp</span></span>
+      <svg class="i chev"><use href="#i-chev"/></svg>
+    </a>
+
+    <a class="btn vip" id="vip" data-conta="vip">
+      <span class="vip-head">
+        <span class="ic"><svg class="i"><use href="#i-crown"/></svg></span>
+        <span class="txt"><span class="t">Quero entrar no Grupo VIP</span><span class="s">Entrar é grátis · +150 membros</span></span>
+        <svg class="i chev"><use href="#i-chev"/></svg>
+      </span>
+      <ul class="vip-list">
+        <li><svg class="i"><use href="#i-check"/></svg>Promoções só para o grupo</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Novidades antes de todo mundo</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Aviso quando a peça volta</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Sorteios e brindes</li>
+      </ul>
+    </a>
+
+    <a class="btn map" data-conta="loja" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20Nossa%20Senhora%20da%20Concei%C3%A7%C3%A3o%2C%2055%2C%20Centro%2C%20Setubinha%20-%20MG">
+      <span class="ic"><svg class="i"><use href="#i-pin"/></svg></span>
+      <span class="txt"><span class="t">Como chegar na loja</span><span class="s">Av. N. Sra. da Conceição, 55<br>Centro de Setubinha</span></span>
+      <span class="map-go"><svg class="i"><use href="#i-chev"/></svg></span>
+    </a>
+
+    <ul class="perks">
+      <li><svg class="i"><use href="#i-card"/></svg>Até 3x sem juros na loja</li>
+      <li><svg class="i"><use href="#i-truck"/></svg>Enviamos para todo o Brasil</li>
+    </ul>
+  </main>
+
+  <footer class="foot">
+    <p class="hours"><svg class="i"><use href="#i-clock"/></svg>Seg a sáb 7h–19h</p>
+    <p class="social"><a href="https://www.instagram.com/belo_estiloo/"><svg class="i"><use href="#i-camera"/></svg>@belo_estiloo</a></p>
+    <p class="legal">Belo Estilo · Av. Nossa Senhora da Conceição, 55 – Centro, Setubinha – MG</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  /* ===== PREENCHER ===== */
+  var WA_LOJA = "5533984686967"; // 55 + DDD + número
+  var WA_BARBEIRO = "5533998181939"; // 55 + DDD + número
+  var VIP = "https://chat.whatsapp.com/IW9WgFYHRacCpffGOiLikV"; // link do grupo
+  var API = "";          // endpoint de Setubinha (vazio = sem contagem)
+  // Avisos (horário de Brasília = UTC-3; mês começa em 0). null = não aparece.
+  // EVENTO = { nome:"Live Shop", ini:Date.UTC(2027,0,9,22,30), fim:Date.UTC(2027,0,10,1,0) };
+  // PROMO  = { nome:"Nome", ini:Date.UTC(2027,0,9,3,0), oferta:"Frase", regra:"Condição" };
+  var EVENTO = null, PROMO = null;
+  /* ===================== */
+
+  function $(id) { return document.getElementById(id); }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function br(ms) { return new Date(ms - 3 * 3600000); }
+  function dia(t) { return t.getUTCFullYear() + "-" + pad(t.getUTCMonth() + 1) + "-" + pad(t.getUTCDate()); }
+  function hm(min) { var h = Math.floor(min / 60), m = min % 60; return h + "h" + (m ? pad(m) : ""); }
+  var DAYS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+  var MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+
+  var de = "";
+  try { de = (new URLSearchParams(location.search).get("de") || "").toLowerCase(); } catch (e) {}
+  var ORIGEM = de === "tiktok" ? "TikTok" : "Instagram";
+
+  function zap(id, num, msg) { if (num) $(id).href = "https://wa.me/" + num + "?text=" + encodeURIComponent(msg); }
+  zap("waLoja", WA_LOJA, "Oi! Vim pelo " + ORIGEM + " e quero ver as peças 👑");
+  zap("waBarba", WA_BARBEIRO, "Oi! Vim pelo " + ORIGEM + " e quero marcar um horário na barbearia ✂️");
+  if (VIP) $("vip").href = VIP;
+
+  function conta(botao) {
+    if (!API || /HeadlessChrome|bot|crawler|spider|facebookexternalhit/i.test(navigator.userAgent)) return;
+    try {
+      fetch(API, { method: "POST", mode: "no-cors", keepalive: true,
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ acao: "bio", origem: ORIGEM.toLowerCase(), botao: botao }) }).catch(function () {});
+    } catch (e) {}
+  }
+  conta("visitas");
+  [].forEach.call(document.querySelectorAll("[data-conta]"), function (el) {
+    el.addEventListener("click", function () { conta(el.getAttribute("data-conta")); });
+  });
+
+  function avisos() {
+    var now = Date.now(), hoje = dia(br(now));
+    var on = !!EVENTO && now < EVENTO.fim + 2 * 3600000;
+    $("evLive").hidden = !on;
+    if (on) {
+      var i = br(EVENTO.ini), hora = hm(i.getUTCHours() * 60 + i.getUTCMinutes());
+      var aoVivo = now >= EVENTO.ini;
+      $("evLiveTag").textContent = EVENTO.nome + " · " + (aoVivo ? "ao vivo agora" :
+        hoje === dia(i) ? "hoje às " + hora : DAYS[i.getUTCDay()] + ", " + pad(i.getUTCDate()) + "/" + pad(i.getUTCMonth() + 1) + " · " + hora);
+      $("evLbl").hidden = aoVivo;
+      if (aoVivo) $("evClock").textContent = "Rolando agora";
+      else {
+        var s = Math.floor((EVENTO.ini - now) / 1000), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600);
+        $("evClock").textContent = (d ? d + "d " : "") + (d || h ? pad(h) + "h " : "") + pad(Math.floor(s % 3600 / 60)) + "m " + pad(s % 60) + "s";
+      }
+    }
+    var pOn = false;
+    if (PROMO) {
+      var p = br(PROMO.ini);
+      pOn = hoje <= dia(p);
+      $("prTag").textContent = "🎈 " + PROMO.nome + " · " + (hoje === dia(p) ? "é hoje" : "dia " + pad(p.getUTCDate()) + "/" + pad(p.getUTCMonth() + 1)) + " · " + MESES[p.getUTCMonth()];
+      $("prOferta").textContent = PROMO.oferta;
+      $("prRegra").textContent = PROMO.regra;
+    }
+    $("agenda").hidden = !pOn;
+  }
+  avisos(); setInterval(avisos, 1000);
+
+  // Seg a sáb, 7h–19h. Domingo fechado. Fecha em feriado nacional.
+  var H = [420, 1140], HOURS = { 1: H, 2: H, 3: H, 4: H, 5: H, 6: H };
+  var HOLIDAYS = ["2026-12-25"];
+  ["2027", "2028"].forEach(function (a) {
+    ["01-01","04-21","05-01","09-07","10-12","11-02","11-15","11-20","12-25"].forEach(function (d) { HOLIDAYS.push(a + "-" + d); });
+  });
+  function hoursOn(t) { return HOLIDAYS.indexOf(dia(t)) >= 0 ? null : HOURS[t.getUTCDay()]; }
+  function status() {
+    var t = br(Date.now()), min = t.getUTCHours() * 60 + t.getUTCMinutes(), today = hoursOn(t);
+    var feriado = !today && !!HOURS[t.getUTCDay()];
+    if (today && min >= today[0] && min < today[1]) return [true, "Aberto agora · fecha às " + hm(today[1])];
+    if (today && min < today[0]) return [false, "Fechado agora · abre hoje às " + hm(today[0])];
+    for (var i = 1; i <= 14; i++) {
+      var n = new Date(t.getTime() + i * 86400000), h = hoursOn(n);
+      if (h) return [false, (feriado ? "Feriado hoje" : "Fechado agora") + " · abre " + (i === 1 ? "amanhã" : DAYS[n.getUTCDay()]) + " às " + hm(h[0])];
+    }
+    return [false, "Fechado agora"];
+  }
+  function paint() { var s = status(); $("status").hidden = false; $("status").classList.toggle("open", s[0]); $("statusText").textContent = s[1]; }
+  paint(); setInterval(paint, 30000);
+})();
+</script>
+</body>
+</html>
