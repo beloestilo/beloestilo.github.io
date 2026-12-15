@@ -234,7 +234,8 @@ ul{list-style:none}
   var WA_LOJA = "5533984686967"; // 55 + DDD + número
   var WA_BARBEIRO = "5533998181939"; // 55 + DDD + número
   var VIP = "https://chat.whatsapp.com/IW9WgFYHRacCpffGOiLikV"; // link do grupo
-  var API = "https://script.google.com/macros/s/AKfycbwFnZ6txFyK_xEjCaINKTP00E4QWqBKnc1Fjgz6lfdDdIf7vJXqyTkuV-b6Mc5ubdI6/exec"; // endpoint de Setubinha (vazio = sem contagem)
+  var API = "https://wamgjhvviiuycirfkfvm.supabase.co/rest/v1/rpc/registrar_bio"; // contagem no Foresee (vazio = sem contagem)
+  var CHAVE = "sb_publishable_Jiz-09YzPOF41kem8txmzQ_zzB9NQOA"; var CODIGO = "2068b6602c5e440392a6";
   // Avisos (horário de Brasília = UTC-3; mês começa em 0). null = não aparece.
   // EVENTO = { nome:"Live Shop", ini:Date.UTC(2027,0,9,22,30), fim:Date.UTC(2027,0,10,1,0) };
   // PROMO  = { nome:"Nome", ini:Date.UTC(2027,0,9,3,0), oferta:"Frase", regra:"Condição" };
@@ -261,9 +262,9 @@ ul{list-style:none}
   function conta(botao) {
     if (!API || /HeadlessChrome|bot|crawler|spider|facebookexternalhit/i.test(navigator.userAgent)) return;
     try {
-      fetch(API, { method: "POST", mode: "no-cors", keepalive: true,
-        headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify({ acao: "bio", origem: ORIGEM.toLowerCase(), botao: botao }) }).catch(function () {});
+      fetch(API, { method: "POST", keepalive: true,
+        headers: { "Content-Type": "application/json", "apikey": CHAVE },
+        body: JSON.stringify({ p_codigo: CODIGO, p_origem: ORIGEM.toLowerCase(), p_botao: botao }) }).catch(function () {});
     } catch (e) {}
   }
   conta("visitas");
